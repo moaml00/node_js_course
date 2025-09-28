@@ -1,0 +1,25 @@
+{
+  "name": "totorial",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/moaml00/node_js_course#readme",
+  "bugs": {
+    "url": "https://github.com/moaml00/node_js_course/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moaml00/node_js_course.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "names.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": " node test.js",
+    "dev": "nodemon event.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
